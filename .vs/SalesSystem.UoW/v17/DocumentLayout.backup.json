@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|c:\\users\\gabis\\source\\repos\\salessystem.uow\\salessystem.uow\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|solutionrelative:salessystem.uow\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|c:\\users\\gabis\\source\\repos\\salessystem.uow\\salessystem.uow\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|solutionrelative:salessystem.uow\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|c:\\users\\gabis\\source\\repos\\salessystem.uow\\salessystem.uow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|solutionrelative:salessystem.uow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|c:\\users\\gabis\\source\\repos\\salessystem.uow\\salessystem.uow\\uow\\unityofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|solutionrelative:salessystem.uow\\uow\\unityofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|c:\\users\\gabis\\source\\repos\\salessystem.uow\\salessystem.uow\\uow\\iunityofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|solutionrelative:salessystem.uow\\uow\\iunityofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|c:\\users\\gabis\\source\\repos\\salessystem.uow\\salessystem.uow\\repositories\\interfaces\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|solutionrelative:salessystem.uow\\repositories\\interfaces\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|c:\\users\\gabis\\source\\repos\\salessystem.uow\\salessystem.uow\\repositories\\implementations\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|solutionrelative:salessystem.uow\\repositories\\implementations\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|c:\\users\\gabis\\source\\repos\\salessystem.uow\\salessystem.uow\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|solutionrelative:salessystem.uow\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|c:\\users\\gabis\\source\\repos\\salessystem.uow\\salessystem.uow\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E26883-6A89-4580-8680-3FCE3303038D}|SalesSystem.UoW\\SalesSystem.UoW.csproj|solutionrelative:salessystem.uow\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "SalesSystem.UoW\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "SalesSystem.UoW\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwCsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:51:32.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Program.cs",
+              "RelativeDocumentMoniker": "SalesSystem.UoW\\Program.cs",
+              "ToolTip": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Program.cs",
+              "RelativeToolTip": "SalesSystem.UoW\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:51:00.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Services\\ClienteService.cs",
+              "RelativeDocumentMoniker": "SalesSystem.UoW\\Services\\ClienteService.cs",
+              "ToolTip": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Services\\ClienteService.cs",
+              "RelativeToolTip": "SalesSystem.UoW\\Services\\ClienteService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAvwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:50:41.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnityOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\UoW\\UnityOfWork.cs",
+              "RelativeDocumentMoniker": "SalesSystem.UoW\\UoW\\UnityOfWork.cs",
+              "ToolTip": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\UoW\\UnityOfWork.cs",
+              "RelativeToolTip": "SalesSystem.UoW\\UoW\\UnityOfWork.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:50:32.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUnityOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\UoW\\IUnityOfWork.cs",
+              "RelativeDocumentMoniker": "SalesSystem.UoW\\UoW\\IUnityOfWork.cs",
+              "ToolTip": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\UoW\\IUnityOfWork.cs",
+              "RelativeToolTip": "SalesSystem.UoW\\UoW\\IUnityOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:50:30.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IClienteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Repositories\\Interfaces\\IClienteRepository.cs",
+              "RelativeDocumentMoniker": "SalesSystem.UoW\\Repositories\\Interfaces\\IClienteRepository.cs",
+              "ToolTip": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Repositories\\Interfaces\\IClienteRepository.cs",
+              "RelativeToolTip": "SalesSystem.UoW\\Repositories\\Interfaces\\IClienteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:50:19.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Repositories\\Implementations\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "SalesSystem.UoW\\Repositories\\Implementations\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Repositories\\Implementations\\GenericRepository.cs",
+              "RelativeToolTip": "SalesSystem.UoW\\Repositories\\Implementations\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:50:11.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "SalesSystem.UoW\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "SalesSystem.UoW\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:50:07.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "SalesSystem.UoW\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\gabis\\source\\repos\\SalesSystem.UoW\\SalesSystem.UoW\\Models\\Cliente.cs",
+              "RelativeToolTip": "SalesSystem.UoW\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T00:49:36.303Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
